@@ -17,6 +17,8 @@ Or, in Claude Code, install it as a plugin:
 /plugin install sollama@sollama123
 ```
 
+Plugin skills are namespaced, so you call this one as `/sollama:apple-app`. Claude still picks it up on its own when your request matches.
+
 ## Skills
 
 - **[apple-app](skills/apple-app/SKILL.md)** — Build, sign, notarize and ship a native macOS app end to end: SwiftPM or Xcode bundle, Info.plist, icon, ad-hoc → Developer ID signing, notarization, DMG/ZIP, GitHub release, Homebrew cask, TCC permissions, menu bar apps, Sparkle updates, local-first defaults.
