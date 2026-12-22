@@ -7,17 +7,17 @@ These are the steps that are easy to get wrong once and then forget: the Info.pl
 ## Install
 
 ```bash
-npx skills@latest add Sollama123/skills
+npx skills@latest add macforgehq/skills
 ```
 
 Or, in Claude Code, install it as a plugin:
 
 ```
-/plugin marketplace add Sollama123/skills
-/plugin install sollama@sollama123
+/plugin marketplace add macforgehq/skills
+/plugin install macforge@macforgehq
 ```
 
-Plugin skills are namespaced, so you call this one as `/sollama:apple-app`. Claude still picks it up on its own when your request matches.
+Plugin skills are namespaced, so you call this one as `/macforge:apple-app`. Claude still picks it up on its own when your request matches.
 
 ## Skills
 
