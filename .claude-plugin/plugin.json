@@ -1,0 +1,21 @@
+{
+  "name": "sollama",
+  "description": "Skills for building native macOS apps: SwiftPM or Xcode bundles, Info.plist, icons, codesigning, notarization, releases, TCC permissions, menu bar apps, and local-first defaults.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sollama123",
+    "url": "https://github.com/Sollama123"
+  },
+  "homepage": "https://github.com/Sollama123/skills",
+  "repository": "https://github.com/Sollama123/skills",
+  "license": "MIT",
+  "keywords": [
+    "macos",
+    "swift",
+    "swiftui",
+    "appkit",
+    "notarization",
+    "codesigning",
+    "apple"
+  ]
+}

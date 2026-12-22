@@ -1,0 +1,15 @@
+{
+  "name": "sollama123",
+  "description": "Skills for building native macOS apps.",
+  "owner": {
+    "name": "Sollama123",
+    "url": "https://github.com/Sollama123"
+  },
+  "plugins": [
+    {
+      "name": "sollama",
+      "source": "./",
+      "description": "Skills for building native macOS apps: SwiftPM or Xcode bundles, Info.plist, icons, codesigning, notarization, releases, TCC permissions, menu bar apps, and local-first defaults."
+    }
+  ]
+}
