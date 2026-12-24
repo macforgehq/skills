@@ -43,7 +43,7 @@ MyApp.app/
 
 | Key | Value |
 | --- | --- |
-| `CFBundleIdentifier` | reverse-DNS, e.g. `com.macforge.myapp` — never change it after release |
+| `CFBundleIdentifier` | reverse-DNS, e.g. `com.macshed.myapp` — never change it after release |
 | `CFBundleExecutable` | the binary name in `Contents/MacOS` |
 | `CFBundleName` / `CFBundleDisplayName` | short name / name in Finder |
 | `CFBundlePackageType` | `APPL` |

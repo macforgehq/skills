@@ -1,13 +1,13 @@
 {
-  "name": "macforge",
+  "name": "macshed",
   "description": "Skills for building native macOS apps: SwiftPM or Xcode bundles, Info.plist, icons, codesigning, notarization, releases, TCC permissions, menu bar apps, and local-first defaults.",
   "version": "1.0.0",
   "author": {
-    "name": "MacForge",
-    "url": "https://github.com/macforgehq"
+    "name": "MacShed",
+    "url": "https://github.com/macshed"
   },
-  "homepage": "https://github.com/macforgehq/skills",
-  "repository": "https://github.com/macforgehq/skills",
+  "homepage": "https://github.com/macshed/skills",
+  "repository": "https://github.com/macshed/skills",
   "license": "MIT",
   "keywords": [
     "macos",

@@ -1,13 +1,13 @@
 {
-  "name": "macforgehq",
+  "name": "macshed",
   "description": "Skills for building native macOS apps.",
   "owner": {
-    "name": "MacForge",
-    "url": "https://github.com/macforgehq"
+    "name": "MacShed",
+    "url": "https://github.com/macshed"
   },
   "plugins": [
     {
-      "name": "macforge",
+      "name": "macshed",
       "source": "./",
       "description": "Skills for building native macOS apps: SwiftPM or Xcode bundles, Info.plist, icons, codesigning, notarization, releases, TCC permissions, menu bar apps, and local-first defaults."
     }

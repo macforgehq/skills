@@ -7,17 +7,17 @@ These are the steps that are easy to get wrong once and then forget: the Info.pl
 ## Install
 
 ```bash
-npx skills@latest add macforgehq/skills
+npx skills@latest add macshed/skills
 ```
 
 Or, in Claude Code, install it as a plugin:
 
 ```
-/plugin marketplace add macforgehq/skills
-/plugin install macforge@macforgehq
+/plugin marketplace add macshed/skills
+/plugin install macshed@macshed
 ```
 
-Plugin skills are namespaced, so you call this one as `/macforge:apple-app`. Claude still picks it up on its own when your request matches.
+Plugin skills are namespaced, so you call this one as `/macshed:apple-app`. Claude still picks it up on its own when your request matches.
 
 ## Skills
 
